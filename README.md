@@ -2,6 +2,12 @@
 
 一个单文件网页小工具，用翻卡片的方式练习日语假名。无需构建、无依赖，打开 `index.html` 即可使用，也可以直接部署到 GitHub Pages。
 
+在线练习：https://sol-ai-builds.github.io/kana-practice/
+
+## 反馈
+
+发现 bug 或有想法，欢迎到 [Issues](https://github.com/sol-ai-builds/kana-practice/issues/new) 留言；页面底部也有「反馈一下」入口。
+
 ## 功能
 
 - 三种题目模式：罗马音 / 平假名 / 片假名，点卡片翻面看另外两种写法，再点翻回
