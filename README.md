@@ -4,6 +4,9 @@
 
 在线练习：https://sol-ai-builds.github.io/kana-practice/
 
+> 给刚开始学日语的人：不用背五十音表顺序，随机抽卡、翻面自查，碎片时间刷 20 张。
+> 手机打开在线链接，添加到主屏幕就能当 App 用，不用注册。
+
 ## 反馈
 
 发现 bug 或有想法，欢迎填[反馈表单](https://tally.so/r/LD0LM2)（免登录，页面底部也有「反馈一下」入口）；开发者也可以直接提 [Issue](https://github.com/sol-ai-builds/kana-practice/issues/new)。
